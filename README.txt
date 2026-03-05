@@ -1,0 +1,9 @@
+代码：
+splits.py：将pdf每页分割为9张png格式图片
+extracted.py：从每张png图片中提取文本（中英文）
+recognize_components.py：从文本中分离元器件名称
+训练数据：
+MiniItems.pdf：原版本pdf的前4页，为方便轻量级调试，整个过程只用了这个pdf（前4页基本包含全部pdf中出现的数据类型），最终结果也是用这个pdf提取的
+结果：
+components.txt：提取的元器件结果的txt文件
+components.xlsx：提取的元器件结果的xlsx文件
